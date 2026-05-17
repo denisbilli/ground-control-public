@@ -1,0 +1,860 @@
+{
+  "name": "oneweb_demo",
+  "description": "OneWeb-inspired scenario: 60 satellites (6 planes \u00d7 10), 12 global ground stations. Validates combined DTN policy at realistic polar-coverage topology. Reference: EXP-040/041.",
+  "duration_minutes": 100,
+  "time_step_seconds": 30,
+  "random_seed": 42,
+  "sla": {
+    "max_latency_seconds": 600,
+    "min_delivery_ratio": 0.99
+  },
+  "satellites": [
+    {
+      "id": "SAT-001",
+      "plane": 0,
+      "initial_phase_deg": 0.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-002",
+      "plane": 0,
+      "initial_phase_deg": 36.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-003",
+      "plane": 0,
+      "initial_phase_deg": 72.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-004",
+      "plane": 0,
+      "initial_phase_deg": 108.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-005",
+      "plane": 0,
+      "initial_phase_deg": 144.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-006",
+      "plane": 0,
+      "initial_phase_deg": 180.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-007",
+      "plane": 0,
+      "initial_phase_deg": 216.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-008",
+      "plane": 0,
+      "initial_phase_deg": 252.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-009",
+      "plane": 0,
+      "initial_phase_deg": 288.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-010",
+      "plane": 0,
+      "initial_phase_deg": 324.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-011",
+      "plane": 1,
+      "initial_phase_deg": 6.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-012",
+      "plane": 1,
+      "initial_phase_deg": 42.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-013",
+      "plane": 1,
+      "initial_phase_deg": 78.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-014",
+      "plane": 1,
+      "initial_phase_deg": 114.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-015",
+      "plane": 1,
+      "initial_phase_deg": 150.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-016",
+      "plane": 1,
+      "initial_phase_deg": 186.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-017",
+      "plane": 1,
+      "initial_phase_deg": 222.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-018",
+      "plane": 1,
+      "initial_phase_deg": 258.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-019",
+      "plane": 1,
+      "initial_phase_deg": 294.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-020",
+      "plane": 1,
+      "initial_phase_deg": 330.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-021",
+      "plane": 2,
+      "initial_phase_deg": 12.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-022",
+      "plane": 2,
+      "initial_phase_deg": 48.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-023",
+      "plane": 2,
+      "initial_phase_deg": 84.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-024",
+      "plane": 2,
+      "initial_phase_deg": 120.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-025",
+      "plane": 2,
+      "initial_phase_deg": 156.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-026",
+      "plane": 2,
+      "initial_phase_deg": 192.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-027",
+      "plane": 2,
+      "initial_phase_deg": 228.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-028",
+      "plane": 2,
+      "initial_phase_deg": 264.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-029",
+      "plane": 2,
+      "initial_phase_deg": 300.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-030",
+      "plane": 2,
+      "initial_phase_deg": 336.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-031",
+      "plane": 3,
+      "initial_phase_deg": 18.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-032",
+      "plane": 3,
+      "initial_phase_deg": 54.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-033",
+      "plane": 3,
+      "initial_phase_deg": 90.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-034",
+      "plane": 3,
+      "initial_phase_deg": 126.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-035",
+      "plane": 3,
+      "initial_phase_deg": 162.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-036",
+      "plane": 3,
+      "initial_phase_deg": 198.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-037",
+      "plane": 3,
+      "initial_phase_deg": 234.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-038",
+      "plane": 3,
+      "initial_phase_deg": 270.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-039",
+      "plane": 3,
+      "initial_phase_deg": 306.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-040",
+      "plane": 3,
+      "initial_phase_deg": 342.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-041",
+      "plane": 4,
+      "initial_phase_deg": 24.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-042",
+      "plane": 4,
+      "initial_phase_deg": 60.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-043",
+      "plane": 4,
+      "initial_phase_deg": 96.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-044",
+      "plane": 4,
+      "initial_phase_deg": 132.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-045",
+      "plane": 4,
+      "initial_phase_deg": 168.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-046",
+      "plane": 4,
+      "initial_phase_deg": 204.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-047",
+      "plane": 4,
+      "initial_phase_deg": 240.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-048",
+      "plane": 4,
+      "initial_phase_deg": 276.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-049",
+      "plane": 4,
+      "initial_phase_deg": 312.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-050",
+      "plane": 4,
+      "initial_phase_deg": 348.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-051",
+      "plane": 5,
+      "initial_phase_deg": 30.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-052",
+      "plane": 5,
+      "initial_phase_deg": 66.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-053",
+      "plane": 5,
+      "initial_phase_deg": 102.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-054",
+      "plane": 5,
+      "initial_phase_deg": 138.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-055",
+      "plane": 5,
+      "initial_phase_deg": 174.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-056",
+      "plane": 5,
+      "initial_phase_deg": 210.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-057",
+      "plane": 5,
+      "initial_phase_deg": 246.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-058",
+      "plane": 5,
+      "initial_phase_deg": 282.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-059",
+      "plane": 5,
+      "initial_phase_deg": 318.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    },
+    {
+      "id": "SAT-060",
+      "plane": 5,
+      "initial_phase_deg": 354.0,
+      "buffer_mb": 1024,
+      "data_generation": {
+        "mb_per_minute": 1.5,
+        "priority": "bulk",
+        "packet_size_mb": 0.5,
+        "ttl_seconds": 900
+      }
+    }
+  ],
+  "ground_stations": [
+    {
+      "id": "GS-SVALBARD",
+      "lat": 78.9,
+      "lon": 16.0,
+      "capacity_mbps": 200,
+      "cost_per_minute": 18.0,
+      "available": true
+    },
+    {
+      "id": "GS-FUCINO",
+      "lat": 41.9,
+      "lon": 13.6,
+      "capacity_mbps": 200,
+      "cost_per_minute": 12.0,
+      "available": true
+    },
+    {
+      "id": "GS-KOUROU",
+      "lat": 5.2,
+      "lon": -52.8,
+      "capacity_mbps": 200,
+      "cost_per_minute": 11.0,
+      "available": true
+    },
+    {
+      "id": "GS-PERTH",
+      "lat": -31.9,
+      "lon": 115.8,
+      "capacity_mbps": 200,
+      "cost_per_minute": 12.0,
+      "available": true
+    },
+    {
+      "id": "GS-HAWAII",
+      "lat": 21.3,
+      "lon": -157.8,
+      "capacity_mbps": 200,
+      "cost_per_minute": 14.0,
+      "available": true
+    },
+    {
+      "id": "GS-FAIRBANKS",
+      "lat": 64.8,
+      "lon": -147.7,
+      "capacity_mbps": 200,
+      "cost_per_minute": 16.0,
+      "available": true
+    },
+    {
+      "id": "GS-SINGAPORE",
+      "lat": 1.3,
+      "lon": 103.8,
+      "capacity_mbps": 200,
+      "cost_per_minute": 13.0,
+      "available": true
+    },
+    {
+      "id": "GS-MCMURDO",
+      "lat": -77.8,
+      "lon": 166.7,
+      "capacity_mbps": 180,
+      "cost_per_minute": 22.0,
+      "available": true
+    },
+    {
+      "id": "GS-PUNTA-ARENAS",
+      "lat": -53.1,
+      "lon": -70.9,
+      "capacity_mbps": 180,
+      "cost_per_minute": 15.0,
+      "available": true
+    },
+    {
+      "id": "GS-GOONHILLY",
+      "lat": 50.0,
+      "lon": -5.2,
+      "capacity_mbps": 200,
+      "cost_per_minute": 12.0,
+      "available": true
+    },
+    {
+      "id": "GS-TOKYO",
+      "lat": 35.7,
+      "lon": 139.7,
+      "capacity_mbps": 200,
+      "cost_per_minute": 14.0,
+      "available": true
+    },
+    {
+      "id": "GS-HOUSTON",
+      "lat": 29.8,
+      "lon": -95.4,
+      "capacity_mbps": 200,
+      "cost_per_minute": 13.0,
+      "available": true
+    }
+  ],
+  "link_model": {
+    "sat_ground_range_km": 3500,
+    "rf_isl_range_km": 4500,
+    "laser_isl_range_km": 5000,
+    "rf_capacity_mbps": 50,
+    "laser_capacity_mbps": 200,
+    "max_rf_degree": 2,
+    "max_laser_degree": 4,
+    "link_failure_probability": 0.005
+  },
+  "routing": {
+    "policy": "topology_gateway",
+    "allow_store_and_forward": true,
+    "gateway_election": "ground_visibility_and_centrality"
+  },
+  "events": [
+    {
+      "time_minute": 40,
+      "type": "ground_station_down",
+      "target": "GS-SVALBARD",
+      "duration_minutes": 15
+    },
+    {
+      "time_minute": 70,
+      "type": "ground_station_down",
+      "target": "GS-MCMURDO",
+      "duration_minutes": 10
+    }
+  ]
+}

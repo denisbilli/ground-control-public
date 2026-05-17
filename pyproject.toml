@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ground-control"
+version = "0.1.0"
+description = "Ground Control — LEO satellite network policy simulator (research demo)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "LicenseRef-PolyForm-NC-1.0"
+dependencies = [
+  "networkx>=3.2",
+]
+
+[project.scripts]
+ground-control = "ground_control.cli:main"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["ground_control*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,5 +1,7 @@
 # Ground Control — LEO Network Policy Simulator
 
+[![pytest](https://github.com/denisbilli/ground-control-public/actions/workflows/pytest.yml/badge.svg)](https://github.com/denisbilli/ground-control-public/actions/workflows/pytest.yml)
+
 > **Research demo repository.** This repository accompanies the whitepaper
 > *"Ground Control: Falsification-Driven Design of LEO Satellite Network Policies"*
 > and contains a reproducible simulation engine with selected results.
@@ -44,9 +46,11 @@ The engine computes paper-aligned metrics per traffic class (`command`, `telemet
 | Buffer sensitivity 25→200 pkt/sat | **< 0.3 pp** difference | EXP-050 |
 | Laser ISL advantage over radio at same topology | **+15 pp** (not +35 pp) | EXP-022 |
 
-**The dominant insight:** in a capacity-bound LEO network, routing policy is almost
-irrelevant. The single largest lever is gateway count — every gateway removed is
-irreversible geometric coverage loss that no routing sophistication can compensate.
+**The dominant insight:** in validated OneWeb/TLE stress tests, gateway count is the
+dominant robustness stressor. Across the broader experimental path, DTN policy remains
+the largest gain contributor from baseline to optimized configuration — every gateway
+removed is irreversible geometric coverage loss that no routing sophistication can
+compensate.
 
 See [paper/PAPER.pdf](paper/PAPER.pdf) for full methodology, falsification
 protocol, and all 50 experiments.
@@ -130,8 +134,8 @@ the JSON value.
 ground-control-public/
 │
 ├── paper/
-│   ├── PAPER.pdf              # Full whitepaper (50+ pages, 15 figures)
-│   └── figures/               # All reproducible figures (PNG, 300 DPI)
+│   ├── PAPER.pdf              # Full whitepaper
+│   └── figures/               # Figures generated from private repository (PNG, 300 DPI)
 │
 ├── ground_control/            # Core simulation engine (pip-installable)
 │   ├── models.py              # Datamodel: Scenario, Satellite, Packet, ...
@@ -200,8 +204,22 @@ It is **not** directly comparable to the paper's quantitative results (e.g.,
 ## Reproducibility note
 
 The model is deterministic given a fixed `random_seed` in the scenario JSON.
-All figures in `paper/figures/` were generated from the full private repository
-using real TLE data; they are not reproducible from this demo simulator alone.
+Some figures were generated from the full private repository, including experiments
+based on synthetic Walker-Star scenarios and real OneWeb TLE + SGP4 runs; they are
+not reproducible from this demo simulator alone.
+
+---
+
+## Citation
+
+If you use this software, please cite it as:
+
+```
+Denis Billi, "Ground Control — Falsification-Driven Design of LEO Satellite Network Policies",
+Technical Report, May 2026. https://github.com/denisbilli/ground-control-public
+```
+
+Preferred machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).
 
 ---
 
